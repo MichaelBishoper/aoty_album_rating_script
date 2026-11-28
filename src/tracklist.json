@@ -1,0 +1,279 @@
+{
+  "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+  "asin": "B00005BF6F",
+  "release-events": [
+    {
+      "date": "2001-05-16",
+      "area": {
+        "disambiguation": "",
+        "name": "Japan",
+        "sort-name": "Japan",
+        "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+        "type-id": null,
+        "iso-3166-1-codes": [
+          "JP"
+        ],
+        "type": null
+      }
+    }
+  ],
+  "text-representation": {
+    "language": "eng",
+    "script": "Latn"
+  },
+  "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+  "packaging": "Cardboard/Paper Sleeve",
+  "media": [
+    {
+      "format": "CD",
+      "format-id": "9712d52a-4509-3d4b-a1a2-67c88c643e31",
+      "track-count": 15,
+      "title": "",
+      "position": 1,
+      "tracks": [
+        {
+          "recording": {
+            "first-release-date": "1986-10-27",
+            "id": "4b2375fc-86be-4ce7-8711-46e42814b031",
+            "video": false,
+            "disambiguation": "",
+            "length": 199600,
+            "title": "Summer’s Cauldron"
+          },
+          "id": "dd1a36ed-72a5-3359-8639-c79e51f97bf8",
+          "title": "Summer’s Cauldron",
+          "position": 1,
+          "number": "1",
+          "length": 200000
+        },
+        {
+          "length": 186000,
+          "number": "2",
+          "position": 2,
+          "title": "Grass",
+          "id": "3c9bd3d8-4fd9-36ca-b607-eecc09f4aeb0",
+          "recording": {
+            "title": "Grass",
+            "length": 185866,
+            "video": false,
+            "disambiguation": "",
+            "first-release-date": "1986-10-27",
+            "id": "2bc0b9aa-15fc-46ff-829b-8236ebbbb581"
+          }
+        },
+        {
+          "length": 194000,
+          "number": "3",
+          "title": "The Meeting Place",
+          "position": 3,
+          "id": "36341c63-1492-3a35-a1d6-dfb151442a25",
+          "recording": {
+            "title": "The Meeting Place",
+            "length": 194000,
+            "disambiguation": "",
+            "video": false,
+            "id": "9a25006a-6145-43c1-a733-b1326a8a7d89",
+            "first-release-date": "1986-10-27"
+          }
+        },
+        {
+          "number": "4",
+          "length": 201000,
+          "recording": {
+            "length": 201000,
+            "title": "That’s Really Super, Supergirl",
+            "id": "efed1544-d5d6-4628-93a2-c39f46d6c818",
+            "first-release-date": "1986-10-27",
+            "disambiguation": "",
+            "video": false
+          },
+          "id": "3bdd68fd-7ea6-3694-a57f-d4e8f1cdc8fa",
+          "position": 4,
+          "title": "That’s Really Super, Supergirl"
+        },
+        {
+          "number": "5",
+          "length": 170000,
+          "recording": {
+            "length": 173306,
+            "title": "Ballet for a Rainy Day",
+            "first-release-date": "1986-10-27",
+            "id": "d368f60e-ea43-47c7-a571-abcd7e83e56c",
+            "video": false,
+            "disambiguation": ""
+          },
+          "id": "9ad96b98-840e-3c6d-ab7a-a064c5a71c64",
+          "title": "Ballet for a Rainy Day",
+          "position": 5
+        },
+        {
+          "position": 6,
+          "title": "1000 Umbrellas",
+          "recording": {
+            "length": 221026,
+            "title": "1000 Umbrellas",
+            "id": "2f6fd4e4-49ec-4e61-9477-263b799f7768",
+            "first-release-date": "1986-10-27",
+            "disambiguation": "with segue from Ballet From a Rainy Day",
+            "video": false
+          },
+          "id": "b0abc6d4-a2f9-30f6-9928-890f7d504213",
+          "length": 224000,
+          "number": "6"
+        },
+        {
+          "recording": {
+            "id": "0b643e21-a859-423e-915f-1c9c8ce0d2cc",
+            "first-release-date": "1986-10-27",
+            "disambiguation": "",
+            "video": false,
+            "length": 200000,
+            "title": "Season Cycle"
+          },
+          "id": "7aba100f-0cea-3fd6-8cfd-64fe23db760e",
+          "position": 7,
+          "title": "Season Cycle",
+          "number": "7",
+          "length": 202000
+        },
+        {
+          "position": 8,
+          "title": "Earn Enough for Us",
+          "id": "b3142dcc-fdc8-35ac-aa69-b71993e440c9",
+          "recording": {
+            "length": 174000,
+            "title": "Earn Enough for Us",
+            "first-release-date": "1986-10-27",
+            "id": "5bc595d8-568e-43e0-a6db-ccb932cc3768",
+            "video": false,
+            "disambiguation": "original stereo mix"
+          },
+          "length": 174000,
+          "number": "8"
+        },
+        {
+          "title": "Big Day",
+          "position": 9,
+          "id": "b0c8773c-7b72-369a-bbc3-dd8e8c11193a",
+          "recording": {
+            "length": 212160,
+            "title": "Big Day",
+            "id": "9ca67ada-2b2e-4a88-867c-fd054345cabc",
+            "first-release-date": "1986-10-27",
+            "disambiguation": "",
+            "video": false
+          },
+          "length": 212000,
+          "number": "9"
+        },
+        {
+          "id": "9d4480fe-0427-34a7-9b13-840dc22022bf",
+          "recording": {
+            "title": "Another Satellite",
+            "length": 255933,
+            "disambiguation": "original stereo mix",
+            "video": false,
+            "id": "e450fb23-c274-4883-86cf-60df7a6f2700",
+            "first-release-date": "1986-10-27"
+          },
+          "title": "Another Satellite",
+          "position": 10,
+          "number": "10",
+          "length": 256000
+        },
+        {
+          "number": "11",
+          "length": 146000,
+          "recording": {
+            "disambiguation": "",
+            "video": false,
+            "id": "be38a64e-050e-44d6-a180-e167726fc397",
+            "first-release-date": "1986-10-27",
+            "title": "Mermaid Smiled",
+            "length": 146373
+          },
+          "id": "0ecba9eb-adfd-3f08-bf96-d9aabe616e5f",
+          "title": "Mermaid Smiled",
+          "position": 11
+        },
+        {
+          "recording": {
+            "id": "fc9e9697-fad2-4de7-8365-12343837b493",
+            "first-release-date": "1986-10-27",
+            "disambiguation": "",
+            "video": false,
+            "length": 204000,
+            "title": "The Man Who Sailed Around His Soul"
+          },
+          "id": "a9765d8c-de08-35f9-987e-78602184d19c",
+          "position": 12,
+          "title": "The Man Who Sailed Around His Soul",
+          "number": "12",
+          "length": 204000
+        },
+        {
+          "length": 151000,
+          "number": "13",
+          "position": 13,
+          "title": "Dying",
+          "id": "9a2d1946-2f38-3890-afbd-c33695900e34",
+          "recording": {
+            "video": false,
+            "disambiguation": "",
+            "first-release-date": "1986-10-27",
+            "id": "ef36477c-cf90-46ab-8982-19a0a236d09b",
+            "title": "Dying",
+            "length": 151333
+          }
+        },
+        {
+          "length": 230000,
+          "number": "14",
+          "title": "Sacrificial Bonfire",
+          "position": 14,
+          "recording": {
+            "first-release-date": "1986-10-27",
+            "id": "d0f2b28d-d1f0-4cbd-acb3-72d5ccb76912",
+            "video": false,
+            "disambiguation": "",
+            "length": 225800,
+            "title": "Sacrificial Bonfire"
+          },
+          "id": "4fcf3d35-e04c-3b5b-bf08-464526f4b57f"
+        },
+        {
+          "length": 220000,
+          "number": "15",
+          "position": 15,
+          "title": "Dear God",
+          "recording": {
+            "length": 217000,
+            "title": "Dear God",
+            "id": "41a0137b-d279-4d34-89e8-b15ab5cca8d1",
+            "first-release-date": "1986-08",
+            "disambiguation": "",
+            "video": false
+          },
+          "id": "a64398d8-78f5-3e65-a5b5-bc51ce44be73"
+        }
+      ],
+      "track-offset": 0,
+      "id": "f93a0ded-2168-3cec-9606-448d5ab4063c"
+    }
+  ],
+  "id": "c9d159d6-8486-31ec-9859-f7f7fe86c0f8",
+  "date": "2001-05-16",
+  "quality": "normal",
+  "title": "Skylarking",
+  "country": "JP",
+  "disambiguation": "",
+  "cover-art-archive": {
+    "count": 0,
+    "front": false,
+    "back": false,
+    "artwork": false,
+    "darkened": false
+  },
+  "status": "Official",
+  "barcode": "4988006791053"
+}

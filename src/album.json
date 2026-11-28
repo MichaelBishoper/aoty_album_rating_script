@@ -1,0 +1,361 @@
+{
+  "created": "2026-11-28T17:13:46.315Z",
+  "count": 2,
+  "offset": 0,
+  "release-groups": [
+    {
+      "id": "507d4ab2-03f0-3b8a-a076-cb37d0f970c7",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "score": 100,
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "artist-credit-id": "59c4b90f-e3c9-3601-8e0d-28785d655bbf",
+      "count": 36,
+      "title": "Skylarking",
+      "first-release-date": "1986-10-27",
+      "primary-type": "Album",
+      "artist-credit": [
+        {
+          "name": "XTC",
+          "artist": {
+            "id": "97c86b2c-2765-46a2-aef8-76a7e24c430f",
+            "name": "XTC",
+            "sort-name": "XTC",
+            "disambiguation": "English rock band",
+            "aliases": [
+              {
+                "sort-name": "엑스티씨",
+                "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+                "name": "엑스티씨",
+                "locale": "ko",
+                "type": "Artist name",
+                "primary": true,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "Three Wise Men, The",
+                "name": "The Three Wise Men",
+                "locale": "en_GB",
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "Beech Avenue Boys, The",
+                "name": "The Beech Avenue Boys",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              }
+            ]
+          }
+        }
+      ],
+      "releases": [
+        {
+          "id": "c9d159d6-8486-31ec-9859-f7f7fe86c0f8",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "be6971be-7a63-4151-8ef7-0e9d109e0a2d",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "c4eb0b01-dd8f-4c13-a7d3-bbc829516508",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "e1cfe3c5-7212-4b33-98ac-ad870a83f966",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "24023ebe-f9fc-3975-880b-fb9ed45e3db0",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "0b2c0d6f-6329-382c-a686-477fcdd816eb",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "c4e15bca-0d57-4dcd-af2f-2c1df4446962",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "92ca1820-17c2-4e61-9995-bfe75c9da2d7",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "e56cf18b-605a-4a71-b1c8-cf61d6768601",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "287e6207-b0ef-47f7-ad1a-f5bfaea169ef",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "95e34011-ca15-433c-8f64-703c34a9ade5",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "5e91c709-45f0-3180-a166-e07a28a23065",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "571518ac-4a06-4f57-a8ea-35968cca3edd",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "886cee2f-f5ff-4e33-9fb1-2800db0d9351",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "9b7d58e6-df63-3cc9-9bfa-250d35f963ed",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "5ec95252-874f-4f88-afac-bbb70b22cc2e",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "f5d19eca-d889-40cd-9182-fd3ab9a8a83b",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "199aaac7-4076-49d3-b1c5-f160d29e76eb",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "e6f54638-72e9-3ee9-b870-ee5bdecaa9f6",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "d56128d2-7eb9-344e-9b81-f7a2d9c122ab",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "1789a15e-301a-36e3-851f-0f6e05c30cdd",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "2fe28a8a-7e6e-3393-9062-ddd2fd9888de",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "7da9f7f2-a4e0-3976-95ec-5c52c82191d3",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "ab66e5f9-6555-3a88-9218-366e5cc4419c",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "c70660f8-693a-3966-a6f9-83becfa3173e",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "2b02458d-19de-3e26-a477-8441ce7e7642",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "fb25dcec-8b7a-3066-bbda-506aba552e4e",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "1e1ccb12-e8f3-35b9-8653-ee084d76fcc2",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "b0be4e61-19da-4cbc-968c-eeffe264b544",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "fb2fa331-dc40-3fba-b67a-574005a0473e",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "723b4e3f-82d7-4fa9-8c4d-3c034cd633e3",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "7cbdd00d-1f67-3e8b-b227-4e431b8a2c3a",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "53e00444-f287-475b-94c8-3e78c259a2fe",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "90cc066c-02dd-4f40-8034-a52ee91a5d9f",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "4a9f6a0e-248d-3e73-b1a6-b471a0d2a5b8",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        },
+        {
+          "id": "20c8b4ba-11fc-42f1-91c5-8b6fe058b8d3",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "title": "Skylarking",
+          "status": "Official"
+        }
+      ],
+      "tags": [
+        { "count": 2, "name": "rock" },
+        { "count": 0, "name": "pop" },
+        { "count": 0, "name": "alternative rock" },
+        { "count": 2, "name": "new wave" },
+        { "count": 2, "name": "psychedelic pop" },
+        { "count": 6, "name": "pop rock" },
+        { "count": 2, "name": "neo-psychedelia" },
+        { "count": 1, "name": "progressive pop" },
+        { "count": 0, "name": "xtc" },
+        { "count": 0, "name": "contemporary pop/rock" },
+        { "count": 1, "name": "art pop" }
+      ]
+    },
+    {
+      "id": "408127cd-7b76-4917-b7fc-6e150f7e8195",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "score": 72,
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "artist-credit-id": "59c4b90f-e3c9-3601-8e0d-28785d655bbf",
+      "count": 1,
+      "title": "Demos 6 Skylarking Demos and Others",
+      "first-release-date": "1995",
+      "primary-type": "Album",
+      "secondary-types": [
+        "Demo"
+      ],
+      "secondary-type-ids": [
+        "81598169-0d6c-3bce-b4be-866fa658eda3"
+      ],
+      "artist-credit": [
+        {
+          "name": "XTC",
+          "artist": {
+            "id": "97c86b2c-2765-46a2-aef8-76a7e24c430f",
+            "name": "XTC",
+            "sort-name": "XTC",
+            "disambiguation": "English rock band",
+            "aliases": [
+              {
+                "sort-name": "엑스티씨",
+                "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+                "name": "엑스티씨",
+                "locale": "ko",
+                "type": "Artist name",
+                "primary": true,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "Three Wise Men, The",
+                "name": "The Three Wise Men",
+                "locale": "en_GB",
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              },
+              {
+                "sort-name": "Beech Avenue Boys, The",
+                "name": "The Beech Avenue Boys",
+                "locale": null,
+                "type": null,
+                "primary": null,
+                "begin-date": null,
+                "end-date": null
+              }
+            ]
+          }
+        }
+      ],
+      "releases": [
+        {
+          "id": "36323ea6-df83-43c3-bfd9-4c00bebe71f6",
+          "status-id": "1156806e-d06a-38bd-83f0-cf2284a808b9",
+          "title": "Demos 6 Skylarking Demos and Others",
+          "status": "Bootleg"
+        }
+      ],
+      "tags": [
+        { "count": 1, "name": "rock" },
+        { "count": 1, "name": "alternative rock" },
+        { "count": 1, "name": "pop rock" }
+      ]
+    }
+  ]
+}

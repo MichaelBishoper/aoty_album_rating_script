@@ -1,0 +1,452 @@
+{
+  "created": "2026-11-28T16:50:04.506Z",
+  "count": 63,
+  "offset": 0,
+  "artists": [
+    {
+      "id": "97c86b2c-2765-46a2-aef8-76a7e24c430f",
+      "type": "Group",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+      "score": 100,
+      "name": "XTC",
+      "sort-name": "XTC",
+      "country": "GB",
+      "area": {
+        "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "United Kingdom",
+        "sort-name": "United Kingdom",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "begin-area": {
+        "id": "aee482fe-df6b-4f0f-849f-18f2329bab7c",
+        "type": "Subdivision",
+        "type-id": "fd3d44c5-80a1-3842-9745-2c4972d35afa",
+        "name": "Swindon",
+        "sort-name": "Swindon",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "disambiguation": "English rock band",
+      "isnis": [
+        "0000000115474610"
+      ],
+      "life-span": {
+        "begin": "1976",
+        "end": "2006",
+        "ended": true
+      },
+      "aliases": [
+        {
+          "sort-name": "엑스티씨",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "엑스티씨",
+          "locale": "ko",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Three Wise Men, The",
+          "name": "The Three Wise Men",
+          "locale": "en_GB",
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Beech Avenue Boys, The",
+          "name": "The Beech Avenue Boys",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        { "count": 1, "name": "rock" },
+        { "count": 0, "name": "alternative rock" },
+        { "count": -2, "name": "punk" },
+        { "count": -1, "name": "british" },
+        { "count": 8, "name": "post-punk" },
+        { "count": 10, "name": "new wave" },
+        { "count": 2, "name": "power pop" },
+        { "count": 1, "name": "art rock" },
+        { "count": 0, "name": "baroque pop" },
+        { "count": 7, "name": "psychedelic pop" },
+        { "count": 2, "name": "pop rock" },
+        { "count": 0, "name": "neo-psychedelia" },
+        { "count": 1, "name": "art punk" },
+        { "count": 1, "name": "english" },
+        { "count": 4, "name": "chamber pop" },
+        { "count": -2, "name": "england" },
+        { "count": -1, "name": "classic pop and rock" },
+        { "count": -1, "name": "xtc" },
+        { "count": -1, "name": "pop/rock" },
+        { "count": 7, "name": "art pop" },
+        { "count": 1, "name": "zolo" }
+      ]
+    },
+    {
+      "id": "bd11eae4-b608-457d-8093-251d7fc0b975",
+      "type": "Person",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "score": 76,
+      "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+      "name": "XTC",
+      "sort-name": "XTC",
+      "gender": "male",
+      "disambiguation": "UK grime MC, affiliated with Ruff Sqwad",
+      "isnis": [
+        "0000000466754120"
+      ],
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "fbf3ad2d-2561-4d8b-9ae2-70a11696efbf",
+      "type": "Person",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "score": 76,
+      "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+      "name": "XTC",
+      "sort-name": "XTC",
+      "gender": "male",
+      "country": "GB",
+      "area": {
+        "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "United Kingdom",
+        "sort-name": "United Kingdom",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "disambiguation": "Adam Charles Loke",
+      "isnis": [
+        "0000000502486515"
+      ],
+      "life-span": {
+        "begin": "1974-04-12",
+        "end": "2019-07-10",
+        "ended": true
+      }
+    },
+    {
+      "id": "f037624f-b9f2-450b-9349-efd9d0d93096",
+      "score": 75,
+      "name": "XTC",
+      "sort-name": "XTC",
+      "disambiguation": "ragga jungle",
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "faf29997-71bf-4f8b-a4cb-4dc62fbd215f",
+      "score": 75,
+      "name": "XTC",
+      "sort-name": "XTC",
+      "disambiguation": "hardcore techno/terrorcore",
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "541fbc06-1bc9-406b-94b8-961fc07e1f52",
+      "score": 75,
+      "name": "XTC",
+      "sort-name": "XTC",
+      "disambiguation": "’90s hardcore dance",
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "5fe28995-0fcf-430a-acc1-fd383307511f",
+      "type": "Person",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "score": 75,
+      "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+      "name": "XTC",
+      "sort-name": "XTC",
+      "gender": "male",
+      "area": {
+        "id": "9d5dd675-3cf4-4296-9e39-67865ebee758",
+        "type": "Subdivision",
+        "type-id": "fd3d44c5-80a1-3842-9745-2c4972d35afa",
+        "name": "England",
+        "sort-name": "England",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "disambiguation": "UK producer",
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "99ff5f7f-85e4-4dda-9245-a92ab652f007",
+      "type": "Person",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "score": 75,
+      "name": "XTC",
+      "sort-name": "XTC",
+      "disambiguation": "R&B Beep Ya",
+      "isnis": [
+        "0000000502410481"
+      ],
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "be7b490d-6ea7-478a-9122-1e35e993c379",
+      "type": "Person",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "score": 69,
+      "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+      "name": "Mark XTC",
+      "sort-name": "Mark XTC",
+      "gender": "male",
+      "country": "GB",
+      "area": {
+        "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "United Kingdom",
+        "sort-name": "United Kingdom",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "isnis": [
+        "0000000372599609"
+      ],
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "8454ff7a-9e62-4289-9c68-e336e747bc2f",
+      "type": "Group",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+      "score": 67,
+      "name": "Royal XTC",
+      "sort-name": "Royal XTC",
+      "disambiguation": "trance artist",
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "ef6bc13f-06e5-4731-a6b2-9d3e316583da",
+      "score": 67,
+      "name": "Project XTC",
+      "sort-name": "Project XTC",
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "b98b3527-05e7-4495-a8e5-87347f526aef",
+      "score": 67,
+      "name": "Xtc Planet",
+      "sort-name": "Xtc Planet",
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "6bd14045-53c2-4962-a49a-310a0c5a8207",
+      "score": 66,
+      "name": "Lil XTC",
+      "sort-name": "Lil XTC",
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "1ddfbcd6-433a-47f0-bc0b-66173f44b172",
+      "score": 66,
+      "name": "Digital XTC",
+      "sort-name": "Digital XTC",
+      "disambiguation": "hardcore / gabber",
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "40bcfa65-f7d3-4de0-be49-c167112c7ac0",
+      "score": 66,
+      "name": "XTC Nott",
+      "sort-name": "XTC Nott",
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "7601e944-1575-4f9d-8167-7eb0afd7b451",
+      "score": 66,
+      "name": "Lady XTC",
+      "sort-name": "Lady XTC",
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "f230fb2f-5ba4-4e25-b2e0-62bdc5dfb3a0",
+      "score": 66,
+      "name": "Total XTC",
+      "sort-name": "XTC, Total",
+      "area": {
+        "id": "74e50e58-5deb-4b99-93a2-decbb365c07f",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "New York",
+        "sort-name": "New York",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "e85d55af-bf02-4418-9e6c-a71321a58831",
+      "score": 66,
+      "name": "XTC-[Notts]",
+      "sort-name": "XTC-[Notts]",
+      "disambiguation": "DNB",
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "9cb0f6ae-8292-440d-b9a0-0651faadc543",
+      "score": 66,
+      "name": "808 XTC",
+      "sort-name": "808 XTC",
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "1be50f85-bced-46f2-954f-ec15183735fd",
+      "type": "Person",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "score": 66,
+      "name": "DJ XTC",
+      "sort-name": "DJ XTC",
+      "disambiguation": "grime artist that works with Visionist",
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "d6f5705a-35c1-4274-9cca-6e180cffcb95",
+      "type": "Person",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "score": 66,
+      "name": "pure xtc",
+      "sort-name": "xtc, pure",
+      "disambiguation": "Taylor Hughes",
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "48ec3235-190c-4c25-823d-b6e4e4e8e4d9",
+      "type": "Person",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "score": 66,
+      "name": "Aeron XTC",
+      "sort-name": "Aeron XTC",
+      "country": "IE",
+      "area": {
+        "id": "390b05d4-11ec-3bce-a343-703a366b34a5",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "Ireland",
+        "sort-name": "Ireland",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "disambiguation": "Irish techno producer",
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "6bb15a47-9327-49bc-9fb7-149f8f50fb52",
+      "score": 59,
+      "name": "Cats on Xtc",
+      "sort-name": "Cats on Xtc",
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "efd873cd-c9bd-496f-9e4c-3ddda7fdf0a5",
+      "score": 59,
+      "name": "Hits of XTC",
+      "sort-name": "Hits of XTC",
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "625607c2-0b9d-4455-abfc-36e93b4eef6a",
+      "type": "Person",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "score": 59,
+      "gender-id": "93452b5a-a947-30c8-934f-6a4056b151c2",
+      "name": "I OV XTC",
+      "sort-name": "I OV XTC",
+      "gender": "female",
+      "area": {
+        "id": "05603563-cd87-4ba7-97a8-2f5336c1b049",
+        "type": "District",
+        "type-id": "84039871-5e47-38ca-a66a-45e512c8290f",
+        "name": "Boyle Heights",
+        "sort-name": "Boyle Heights",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "disambiguation": "Jeanelle Mastema. Visceral Altar & Curator, Flesh-Hooks, Bloodletting, Ritual Theatre,",
+      "life-span": {
+        "begin": "1984-09-15",
+        "ended": null
+      },
+      "aliases": [
+        {
+          "sort-name": "Mastema, Jeanelle",
+          "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+          "name": "Jeanelle Mastema",
+          "locale": null,
+          "type": "Legal name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        { "count": 1, "name": "experimental" },
+        { "count": 1, "name": "body art" }
+      ]
+    }
+  ]
+}
